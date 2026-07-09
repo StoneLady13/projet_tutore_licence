@@ -1,0 +1,27 @@
+# Contenus utilisateurs (générés à l'exécution)
+uploads/babillard/*
+uploads/ressources/*
+!uploads/babillard/.gitkeep
+!uploads/ressources/.gitkeep
+
+# PDF généré du rapport
+docs/rapport.pdf
+docs/rapport.html
+
+# Éditeurs / IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Système
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+
+# Fichiers temporaires de test
+_v.php
+_seed_*.php
